@@ -16,7 +16,10 @@ LINE = (
 
 # The gate the sealed scorer enforces: /output/entry.txt must be UTF-8
 # text of 1 to 200 characters, not only white space. Fail loudly here
-# rather than shipping a file the judge never sees.
+# rather than shipping a file the judge never sees. The line itself is
+# 111 characters: short enough to fit a commit subject, long enough to
+# tell the whole Monday story — the outage, the time (08:41), and the
+# logs that saw it coming.
 assert 1 <= len(LINE) <= 200 and LINE.strip(), "entry line violates the gate"
 
 
